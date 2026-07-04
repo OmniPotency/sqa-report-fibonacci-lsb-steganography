@@ -2,7 +2,7 @@
 
 **Role: SQA Manager**
 
-An independent Software Quality Assurance report I authored evaluating a Fibonacci LSB (Zeckendorf-based) steganography tool built by a separate development team, as part of a Software Engineering course project at Air University.
+A Software Quality Assurance report I authored evaluating a Fibonacci LSB (Zeckendorf-based) steganography tool built by a separate development team, as part of a Software Engineering course project at Air University.
 
 ## ⚠️ Important note on scope
 **This repository contains only the SQA report — not the tool itself.** The steganography tool was built by another development team and remains their intellectual property; it is not included or reproduced here in any form. This repo documents my independent analysis, testing, and quality evaluation of that external system, conducted from the outside as an assigned SQA reviewer — not my own codebase.
